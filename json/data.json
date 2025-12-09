@@ -1,0 +1,104 @@
+{
+  "Projects": [
+    {
+      "show": true,
+      "title": "Artify",
+      "desc": [
+        "Artify is a curated digital art marketplace that spotlights emerging creators and diverse art styles.",
+        "Dynamic hero and gallery showcasing featured artists and collections.",
+        "Personalized artist gallery with storytelling and portfolio highlights.",
+        "Interactive filtering and search by theme, medium, or popularity.",
+        "Responsive layouts and smooth animations.",
+        "Firebase-authenticated flows for seamless onboarding."
+      ],
+      "year": "2024",
+      "preview": "https://artify-sami.netlify.app/",
+      "code": "",
+      "thumbnail": "https://i.ibb.co.com/mV4vTZRS/artify1.png",
+      "images": [
+        "https://i.ibb.co.com/mV4vTZRS/artify1.png",
+        "https://i.ibb.co.com/4w3bjY3s/artify2.png",
+        "https://i.ibb.co.com/Wqyb1g5/appstoress.png",
+        "https://i.ibb.co.com/GQYs1zP9/appstoress2.png"
+      ],
+      "tech": ["React", "Tailwind CSS", "Firebase"],
+      "slug": "artify",
+      "category": [1]
+    },
+    {
+      "show": true,
+      "title": "StyleDecor",
+      "desc": [
+        "Smart Home & Ceremony Decoration Booking System with role-based dashboards and real-time management.",
+        "Modern appointment scheduling, payment integration, and responsive UI."
+      ],
+      "year": "2025",
+      "preview": "https://magical-dusk-71097f.netlify.app/",
+      "code": "",
+      "thumbnail": "https://i.ibb.co.com/zVZzy2SJ/styledecor.png",
+      "images": [
+        "https://i.ibb.co.com/zVZzy2SJ/styledecor.png",
+        "https://i.ibb.co.com/DfZCczPF/styledecor-home.png"
+      ],
+      "tech": ["React", "Tailwind CSS"],
+      "slug": "styledecor",
+      "category": [1]
+    },
+    {
+      "show": true,
+      "title": "WarmPaws",
+      "desc": [
+        "Winter companion platform for pet owners to keep pets warm, safe, and healthy.",
+        "Hero slider, service discovery, Firebase Auth, profiles, tips, vets, membership plans, responsive design."
+      ],
+      "year": "2024",
+      "preview": "https://warmpaw-sami.netlify.app/",
+      "code": "",
+      "thumbnail": "https://i.ibb.co.com/PGtSNRtK/warmpawss.png",
+      "images": [
+        "https://i.ibb.co.com/PGtSNRtK/warmpawss.png",
+        "https://i.ibb.co.com/NdSDNhbx/warmpawss2.png"
+      ],
+      "tech": ["React", "Tailwind CSS", "Firebase"],
+      "slug": "warmpaws",
+      "category": [1]
+    },
+    {
+      "show": true,
+      "title": "Dragon News",
+      "desc": [
+        "Modern, responsive news portal with category-based filtering and clean layout.",
+        "Built with component-based architecture and routing."
+      ],
+      "year": "2024",
+      "preview": "https://dragon-news-sami.netlify.app",
+      "code": "",
+      "thumbnail": "https://i.ibb.co.com/qF37t5bz/dragonnews.png",
+      "images": [
+        "https://i.ibb.co.com/qF37t5bz/dragonnews.png"
+      ],
+      "tech": ["React", "Tailwind CSS"],
+      "slug": "dragon-news",
+      "category": [1]
+    },
+    {
+      "show": true,
+      "title": "Project FPV",
+      "desc": [
+        "FPV project interface and dashboards.",
+        "Responsive Next.js client with modern UI."
+      ],
+      "year": "2025",
+      "preview": "https://project-fpv-next-client.vercel.app",
+      "code": "",
+      "thumbnail": "https://i.ibb.co.com/fVXQPZ98/fpv1.png",
+      "images": [
+        "https://i.ibb.co.com/fVXQPZ98/fpv1.png",
+        "https://i.ibb.co.com/7dm6NFDD/fpv2.png"
+      ],
+      "tech": ["NextJS", "Tailwind CSS"],
+      "slug": "project-fpv",
+      "category": [1]
+    }
+  ]
+}

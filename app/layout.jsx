@@ -15,7 +15,7 @@ export const metadata = {
 		"My name is Abdullah Al Sami. I am from Bangladesh and a CSE student at Bangladesh University.",
 
     author: "Abdullah Al Sami",
-    siteUrl: "https://www.alvalens.my.id",
+    siteUrl: "https://sami-portfolio-n-ext-js.vercel.app",
     applicationName: "Abdullah Al Sami",
 
     keywords: [
@@ -30,7 +30,7 @@ export const metadata = {
 
     openGraph: {
 		type: "website",
-		url: "https://www.alvalens.my.id",
+        url: "https://sami-portfolio-n-ext-js.vercel.app",
 		title: "Abdullah Al Sami | Portfolio",
 		site_name: "Abdullah Al Sami | Portfolio",
 		description: "My name is Abdullah Al Sami. This is my portfolio website.",

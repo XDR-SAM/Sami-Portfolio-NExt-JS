@@ -28,7 +28,7 @@ const MyPage = () => {
 	const fullpageOptions = {
 		anchors: ["home", "about", "projects", "contact"],
 		scrollingSpeed: 1000,
-		licenseKey: "gplv3-license",
+		licenseKey: "OPEN-SOURCE-GPLV3-LICENSE",
 		menu: "#sidebar",
 		lockAnchors: false,
 	};

@@ -2,13 +2,14 @@
   "name": "abdullah-al-sami-portfolio-website",
   "author": {
     "name": "Abdullah Al Sami",
-    "email": "alvalen.shafel04@gmail.com",
+    "email": "tdxfarhan@gmail.com",
     "url": ""
   },
   "license": "GPL-3.0",
   "copyright": "Copyright (C) 2025 Abdullah Al Sami",
   "version": "1.0.0",
   "private": true,
+  "packageManager": "pnpm@9.12.3",
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",

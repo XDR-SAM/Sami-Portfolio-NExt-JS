@@ -1,7 +1,8 @@
 # Abdullah Al Sami Portfolio
 
 A modern personal portfolio built with Next.js. It features animated sections, project highlights powered by JSON data, and a clean, responsive UI designed for fast browsing and simple customization.
-
+## live link : https://sami.makezaa.com
+## live link alternative : https://sami-portfolio-n-ext-js.vercel.app
 ## Features
 
 - Animated sections with smooth transitions
